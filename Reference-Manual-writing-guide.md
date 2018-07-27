@@ -2,12 +2,12 @@ Reference Manual writing guide
 
 The reference manual is the place to document the available tools, settings and functionality.
 
-A manual entry about a tool should contain: 
+A manual entry about a tool or a setting should contain: 
 
 * a screenshot of the menu location
-* in case it is not clear: where the tool is
-* what the tool is
-* what the tool does
+* in case it is not clear: where the tool/setting is
+* what the tool/setting is
+* what the tool/setting does
 * in case it has a last operator entry: all the settings from the last operator
 * and in case it is not clear: how to use it 
 
