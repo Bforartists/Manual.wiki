@@ -4,12 +4,12 @@ The reference manual is the place to document the available tools and functional
 
 A manual entry about a tool should contain: 
 
-a screenshot of the menu location
-in case it is not clear: where the tool is
-what the tool is
-what the tool does
-in case it has a last operator entry: all the settings from the last operator
-and in case it is not clear: how to use it 
+* a screenshot of the menu location
+* in case it is not clear: where the tool is
+* what the tool is
+* what the tool does
+* in case it has a last operator entry: all the settings from the last operator
+* and in case it is not clear: how to use it 
 
 How to use a tool can in some cases mean to write a short tutorial about the useage. But it should be really as short as possible, for just the tool. And not end in a general CG tutorial. Unfortunately something that i have also seen in the Blender manual before.
 
