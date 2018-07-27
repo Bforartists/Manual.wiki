@@ -1,6 +1,6 @@
 Reference Manual writing guide
 
-The reference manual is the place to document the available tools and functionality.
+The reference manual is the place to document the available tools, settings and functionality.
 
 A manual entry about a tool should contain: 
 
@@ -21,7 +21,7 @@ For example, this one, taken from the Blender manual:
 
 "Uses Simple Direct Media Layer API from libsdl.org to render sounds directly to the sound device output. **Very useful for sequencer strips editing.**"
 
-For the reference manual it is not of interest if the tool is useful or not. It is just of interest where it is and what it does. I think you can imagine how the manual would look like when every item would contain an additional entry about where somebody thinks that the tool is useful.
+For the reference manual it is not of interest if the tool or setting is useful or not. It is just of interest where it is and what it does. I think you can imagine how the manual would look like when every item would contain an additional entry about where somebody thinks that the tool or setting is useful.
 
 You can also read other biased opinions in the Blender manual. Like that Angle based is better than Conformal unwrapping. Which is not only utter nonsense, it's just two tools with somehow equal purposes but different results. But simply does not belong into a reference manual.
 
