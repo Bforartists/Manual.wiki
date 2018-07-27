@@ -11,7 +11,7 @@ A manual entry about a tool or a setting should contain:
 * in case it has a last operator entry: all the settings from the last operator
 * and in case it is not clear: how to use it 
 
-How to use a tool can in some cases mean to write a short tutorial about the useage. But it should be really as short as possible, for just the tool. And not end in a general CG tutorial. Unfortunately something that i have also seen in the Blender manual before.
+How to use a tool can in some cases mean to write a short tutorial about the useage. But it should be really as short as possible, for just the tool. And not end in a general CG tutorial. Unfortunately something that I have also seen in the Blender manual before.
 
 Examples can be found in all chapters written by me, for example 3.1.1 - 3D View by tools
 
