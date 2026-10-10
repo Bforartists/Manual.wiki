@@ -1,6 +1,6 @@
 # ✍️ Plain writing
 
-> 🧪 **Proposed workflow.** Docs 2.0 is being tested on the branch [`docs2/tier1-getting-started`](https://github.com/Bforartists/Manual/tree/docs2/tier1-getting-started/docs2). The `.odt` manual on `master` is still the official one. GitHub wikis can't be branched, so this page shows the proposal live; it is written and reviewed in [`docs2/dev-docs/`](https://github.com/Bforartists/Manual/tree/docs2/tier1-getting-started/docs2/dev-docs).
+> 🧪 **Proposed workflow.** Docs 2.0 is being tested on the branch [`docs2/main`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2). The `.odt` manual on `master` is still the official one. GitHub wikis can't be branched, so this page shows the proposal live; it is written and reviewed in [`docs2/dev-docs/`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2/dev-docs).
 
 > **Docs pages contain no special codes. Write normally; the website turns plain patterns into components.**
 
@@ -56,6 +56,30 @@ source:                              # read-only
 Page title = the editor or area · `##` object type · `###` mode · `####` area · `#####` panel or menu.
 
 ---
+
+## 🧩 Sub-chapters on one page, with icons
+
+Some pages cover a family of things (the 3D View with meshes, curves, lights). Start each one with a level 1
+heading (`#`); add `{icon=name}` at the end for its icon (Bforartists icon names, like the `icon:` field).
+
+```markdown
+Short introduction.
+
+# Meshes {icon=outliner_ob_mesh}
+
+## Add a mesh
+
+# Curves {icon=outliner_ob_curve}
+```
+
+| Place | What shows |
+|---|---|
+| ⬅️ Left sidebar | The page, with a link to each sub-chapter |
+| ➡️ Right side | One panel per sub-chapter with its headings |
+| 📌 Top of the text | A slim bar with the sub-chapter you are reading |
+
+Use `#` only for sub-chapters (the page title comes from the header form). `{icon=…}` works only on `#` headings;
+the check warns elsewhere. Three to eight sub-chapters per page.
 
 ## 🚫 Avoid
 

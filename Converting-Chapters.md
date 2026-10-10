@@ -1,6 +1,6 @@
 # 🔄 Converting chapters
 
-> 🧪 **Proposed workflow.** Docs 2.0 is being tested on the branch [`docs2/tier1-getting-started`](https://github.com/Bforartists/Manual/tree/docs2/tier1-getting-started/docs2). The `.odt` manual on `master` is still the official one. GitHub wikis can't be branched, so this page shows the proposal live; it is written and reviewed in [`docs2/dev-docs/`](https://github.com/Bforartists/Manual/tree/docs2/tier1-getting-started/docs2/dev-docs).
+> 🧪 **Proposed workflow.** Docs 2.0 is being tested on the branch [`docs2/main`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2). The `.odt` manual on `master` is still the official one. GitHub wikis can't be branched, so this page shows the proposal live; it is written and reviewed in [`docs2/dev-docs/`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2/dev-docs).
 
 > **Turn `.odt` chapters into pages without losing a word.**
 
@@ -17,6 +17,24 @@ For maintainers. Writers never need this: once a chapter is converted, it is edi
 | 📦 Python packages | `pip install -r docs2/tools/requirements.txt` |
 
 ---
+
+## 🗺️ Plan a chapter first
+
+```bash
+python3 docs2/tools/inventory.py ../path/to/odt/manual          # words, images, tables per file → docs2/reports/
+python3 docs2/tools/map_pages.py .                               # where every file lands → docs2/reports/page-map.md
+python3 docs2/tools/map_pages.py . --apply --section editors --chapter 7   # move one chapter into pages.json
+```
+
+| File | Holds |
+|---|---|
+| `docs2/tools/sections.yml` | The 8 sidebar sections, in chapter-list order, with folder names and group titles |
+| `docs2/tools/page_map.json` | Every planned page, in `pages.json` format |
+| `docs2/tools/legacy_pages.json` | The current website's documentation addresses, for redirects |
+| `docs2/reports/page-map.md` | The map as a table: done ✅, planned ⏳, very long ✂️ |
+
+The rule: one page per `.odt` file. A chapter becomes a folder with `index.md`, its sub-chapters pages inside it.
+Files under 80 words fold into the page above them.
 
 ## ▶️ Run
 

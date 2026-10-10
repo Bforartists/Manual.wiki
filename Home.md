@@ -1,13 +1,13 @@
 # Bforartists Manual Wiki
 
-> 🧪 **Proposed workflow.** Docs 2.0 is being tested on the branch [`docs2/tier1-getting-started`](https://github.com/Bforartists/Manual/tree/docs2/tier1-getting-started/docs2). The `.odt` manual on `master` is still the official one. GitHub wikis can't be branched, so this page shows the proposal live; it is written and reviewed in [`docs2/dev-docs/`](https://github.com/Bforartists/Manual/tree/docs2/tier1-getting-started/docs2/dev-docs).
+> 🧪 **Proposed workflow.** Docs 2.0 is being tested on the branch [`docs2/main`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2). The `.odt` manual on `master` is still the official one. GitHub wikis can't be branched, so this page shows the proposal live; it is written and reviewed in [`docs2/dev-docs/`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2/dev-docs).
 
 > **Writing, building and publishing the Bforartists manual**
 
 This wiki is for **writers, reviewers and maintainers** of the Bforartists manual. For the manual itself, see the [Bforartists documentation](https://www.bforartists.de).
 
-[![Edit the docs in Pages CMS](https://img.shields.io/badge/Edit_the_docs-Pages_CMS-2ea44f?style=for-the-badge&logo=markdown&logoColor=white)](https://app.pagescms.org/Bforartists/Manual/docs2%2Ftier1-getting-started/collection/docs)
-[![Docs 2.0 branch](https://img.shields.io/badge/Docs_2.0-test_branch-555555?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bforartists/Manual/tree/docs2/tier1-getting-started/docs2)
+[![Edit the docs in Pages CMS](https://img.shields.io/badge/Edit_the_docs-Pages_CMS-2ea44f?style=for-the-badge&logo=markdown&logoColor=white)](https://app.pagescms.org/Bforartists/Manual/docs2%2Fmain/collection/docs)
+[![Docs 2.0 branch](https://img.shields.io/badge/Docs_2.0-docs2%2Fmain-555555?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bforartists/Manual/tree/docs2/main/docs2)
 
 ---
 
@@ -15,11 +15,11 @@ This wiki is for **writers, reviewers and maintainers** of the Bforartists manua
 
 | | 📄 Today: the `.odt` manual | 🧪 Proposed: Docs 2.0 |
 |---|---|---|
-| **Where** | `.odt` chapters on `master` | Markdown pages in `docs2/` on a test branch |
+| **Where** | `.odt` chapters on `master` | Markdown pages in `docs2/` on the `docs2/main` branch |
 | **Edit with** | LibreOffice | Your browser ([Pages CMS](https://app.pagescms.org)), GitHub, or any editor |
 | **Published as** | PDF and website pages copied by hand | The website, synced from GitHub; PDF printed on demand |
 | **Guide** | 📘 [Reference Manual writing guide](https://github.com/Bforartists/Manual/wiki/Reference-Manual-writing-guide) | ✏️ [Editing the docs online](Editing-the-docs-online) |
-| **Status** | ✅ In use | 🧪 Getting Started section in testing |
+| **Status** | ✅ In use | 🧪 Getting Started live on staging; the rest of the manual being converted (Tier 2) |
 
 > 💡 New here? Read [Editing the docs online](Editing-the-docs-online) first. It takes five minutes and you need nothing installed.
 
@@ -57,6 +57,7 @@ This wiki is for **writers, reviewers and maintainers** of the Bforartists manua
 | 🌿 [Branches and review](Branches-and-Review) | Branches, pull requests and who approves what |
 | 🔄 [Converting chapters](Converting-Chapters) | Turning `.odt` chapters into pages without losing a word |
 | ✅ [Checks and previews](Checks-and-Previews) | What every change is checked for, and the preview link |
+| 🌐 [Website sync](Website-Sync) | How a merge reaches the staging website |
 
 ### 📊 Status
 

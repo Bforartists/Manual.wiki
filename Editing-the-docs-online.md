@@ -1,12 +1,12 @@
 # ✏️ Editing the docs online
 
-> 🧪 **Proposed workflow.** Docs 2.0 is being tested on the branch [`docs2/tier1-getting-started`](https://github.com/Bforartists/Manual/tree/docs2/tier1-getting-started/docs2). The `.odt` manual on `master` is still the official one. GitHub wikis can't be branched, so this page shows the proposal live; it is written and reviewed in [`docs2/dev-docs/`](https://github.com/Bforartists/Manual/tree/docs2/tier1-getting-started/docs2/dev-docs).
+> 🧪 **Proposed workflow.** Docs 2.0 is being tested on the branch [`docs2/main`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2). The `.odt` manual on `master` is still the official one. GitHub wikis can't be branched, so this page shows the proposal live; it is written and reviewed in [`docs2/dev-docs/`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2/dev-docs).
 
 > **Fix or write a docs page in your browser. Nothing to install, nothing to host.**
 
 Every save is a Git commit with your name, and changes are reviewed before they reach the website.
 
-[![Edit the docs in Pages CMS](https://img.shields.io/badge/Edit_the_docs-Pages_CMS-2ea44f?style=for-the-badge&logo=markdown&logoColor=white)](https://app.pagescms.org/Bforartists/Manual/docs2%2Ftier1-getting-started/collection/docs)
+[![Edit the docs in Pages CMS](https://img.shields.io/badge/Edit_the_docs-Pages_CMS-2ea44f?style=for-the-badge&logo=markdown&logoColor=white)](https://app.pagescms.org/Bforartists/Manual/docs2%2Fmain/collection/docs)
 
 ---
 
@@ -18,10 +18,10 @@ Every save is a Git commit with your name, and changes are reviewed before they 
 | **Looks like** | A form and a word-processor editor | A plain text box | VS Code, in the browser or on your PC |
 | **Installs** | None | None | None (github.dev) · Git + editor (local) |
 | **WYSIWYG** | ✅ Text, headings, lists, tables, images | ❌ Preview tab | 🟡 Preview beside the text |
-| **Drag and drop images** | ✅ Into the page; the image bot files them | 🟡 Uploads go to GitHub, not the library | 🟡 Copy the file into `docs2/images/` |
+| **Drag and drop images** | ✅ Into the page; the image bot files them | 🟡 Uploads go to GitHub, not the library | 🟡 Copy the file into `docs2/images/_inbox/` |
 | **Insert a tip, image, table** | ✅ `/` menu | ❌ Type it | ❌ Type it |
 | **Review** | Saves to the docs branch; a maintainer opens the pull request | ✅ Opens a pull request for you | ✅ Your own pull request |
-| **Open it** | [Edit the docs](https://app.pagescms.org/Bforartists/Manual/docs2%2Ftier1-getting-started/collection/docs) | ✏️ pencil on any file | Press `.` on the repo page |
+| **Open it** | [Edit the docs](https://app.pagescms.org/Bforartists/Manual/docs2%2Fmain/collection/docs) | ✏️ pencil on any file | Press `.` on the repo page |
 | **Verdict** | ⭐ **The advertised way** | Typos | Bulk and developer work |
 
 On the website, every page will have **Edit this page**, which opens that exact page in Pages CMS.
@@ -46,6 +46,16 @@ On the website, every page will have **Edit this page**, which opens that exact 
 6. Click **Save** (top right). Pages CMS commits your change with your name.
 7. Check your change: on GitHub, the newest commit on the branch is *docs: update … (Pages CMS, your name)*. Only your lines should be green.
 
+### 📁 New chapters and sub-chapters
+
+| To make | Do this in Pages CMS |
+|---|---|
+| 📄 A page | In a section folder, **Add an entry**, give it a title, **Save** |
+| 📁 A chapter with sub-chapters | **Create folder** (`my-chapter`), then **Add an entry** inside it with the file name `index.md` |
+| ↳ A sub-chapter | **Add an entry** inside the chapter folder |
+
+You only type the title. The bot fills in the page ID, section and breadcrumb after you save.
+
 ### 💡 Plain writing: no codes to learn
 
 | To get | Do this |
@@ -65,7 +75,7 @@ More: [Plain writing](Plain-writing).
 |---|---|---|
 | 🧹 | The editor writes pages in its own tidy style | Nothing. The converter writes the same style, so your save only changes your lines |
 | `>` | A plain `>` is saved as `&gt;` | Use `›` for menu paths |
-| 🖼️ | Alt text of a dropped image is its file name | Change it to what the image shows, or let the bot suggest one |
+| 🖼️ | Alt text of a dropped image is its file name | Change it to what the image shows, or the bot uses the heading above it |
 
 ---
 

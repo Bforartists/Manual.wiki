@@ -13,10 +13,11 @@
 - [🌿 Branches and review](Branches-and-Review)
 - [🔄 Converting chapters](Converting-Chapters)
 - [✅ Checks and previews](Checks-and-Previews)
+- [🌐 Website sync](Website-Sync)
 
 **📊 Status**
 - [🛣️ Roadmap](Roadmap)
 
 ---
 
-[![Edit the docs](https://img.shields.io/badge/Edit_the_docs-Pages_CMS-2ea44f?style=flat-square&logo=markdown&logoColor=white)](https://app.pagescms.org/Bforartists/Manual/docs2%2Ftier1-getting-started/collection/docs)
+[![Edit the docs](https://img.shields.io/badge/Edit_the_docs-Pages_CMS-2ea44f?style=flat-square&logo=markdown&logoColor=white)](https://app.pagescms.org/Bforartists/Manual/docs2%2Fmain/collection/docs)
