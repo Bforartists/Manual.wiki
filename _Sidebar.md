@@ -5,6 +5,7 @@
 - [✏️ Editing the docs online](Editing-the-docs-online)
 - [✍️ Plain writing](Plain-writing)
 - [🖼️ Images and screenshots](Images-and-Screenshots)
+- [📐 Formatting standard](Formatting-Standard)
 - [♻️ Shared sections](Shared-Sections)
 - [📘 Reference Manual writing guide](https://github.com/Bforartists/Manual/wiki/Reference-Manual-writing-guide)
 
