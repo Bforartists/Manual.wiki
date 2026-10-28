@@ -26,13 +26,7 @@ On the website, every page has **Edit this page** at the bottom: it opens that e
 
 ---
 
-## 🖋️ Pages CMS (recommended)
-
-### 🔑 One-time setup (maintainer)
-
-1. Push the docs branch to GitHub.
-2. Open [app.pagescms.org](https://app.pagescms.org), sign in with GitHub, and install the **Pages CMS** GitHub App on `Bforartists/Manual` only.
-3. Pages CMS reads `.pages.yml` in the repository root: the page tree, the form, the image library and the commit messages.
+## 🖋️ Pages CMS 
 
 ### ✍️ Writing a page
 
