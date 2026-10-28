@@ -1,7 +1,5 @@
 # ✍️ Plain writing
 
-> 🧪 **Proposed workflow.** Docs 2.0 is being tested on the branch [`docs2/main`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2). The `.odt` manual on `master` is still the official one. GitHub wikis can't be branched, so this page shows the proposal live; it is written and reviewed in [`docs2/dev-docs/`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2/dev-docs).
-
 > **Docs pages contain no special codes. Write normally; the website turns plain patterns into components.**
 
 Pages read well on GitHub too, and the online editor saves them unchanged.

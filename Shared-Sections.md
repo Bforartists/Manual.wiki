@@ -1,7 +1,5 @@
 # ♻️ Shared sections
 
-> 🧪 **Proposed workflow.** Docs 2.0 is being tested on the branch [`docs2/main`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2). The `.odt` manual on `master` is still the official one. GitHub wikis can't be branched, so this page shows the proposal live; it is written and reviewed in [`docs2/dev-docs/`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2/dev-docs).
-
 > **Write a section once. Every page that needs it shows the full text.**
 
 Some menus and panels appear in many places (the Quick menu, the Marker menu). Instead of keeping 20 copies in step, the text lives in one file in `docs2/snippets/`, and each page points to it.

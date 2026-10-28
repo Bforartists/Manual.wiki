@@ -1,12 +1,10 @@
 # ✏️ Editing the docs online
 
-> 🧪 **Proposed workflow.** Docs 2.0 is being tested on the branch [`docs2/main`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2). The `.odt` manual on `master` is still the official one. GitHub wikis can't be branched, so this page shows the proposal live; it is written and reviewed in [`docs2/dev-docs/`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2/dev-docs).
-
 > **Fix or write a docs page in your browser. Nothing to install, nothing to host.**
 
 Every save is a Git commit with your name, and changes are reviewed before they reach the website.
 
-[![Edit the docs in Pages CMS](https://img.shields.io/badge/Edit_the_docs-Pages_CMS-2ea44f?style=for-the-badge&logo=markdown&logoColor=white)](https://app.pagescms.org/Bforartists/Manual/docs2%2Fmain/collection/docs)
+[![Edit the docs in Pages CMS](https://img.shields.io/badge/Edit_the_docs-Pages_CMS-2ea44f?style=for-the-badge&logo=markdown&logoColor=white)](https://app.pagescms.org/bforartists/manual/master/collection/docs)
 
 ---
 
@@ -20,11 +18,11 @@ Every save is a Git commit with your name, and changes are reviewed before they 
 | **WYSIWYG** | ✅ Text, headings, lists, tables, images | ❌ Preview tab | 🟡 Preview beside the text |
 | **Drag and drop images** | ✅ Into the page; the image bot files them | 🟡 Uploads go to GitHub, not the library | 🟡 Copy the file into `docs2/images/_inbox/` |
 | **Insert a tip, image, table** | ✅ `/` menu | ❌ Type it | ❌ Type it |
-| **Review** | Saves to the docs branch; a maintainer opens the pull request | ✅ Opens a pull request for you | ✅ Your own pull request |
-| **Open it** | [Edit the docs](https://app.pagescms.org/Bforartists/Manual/docs2%2Fmain/collection/docs) | ✏️ pencil on any file | Press `.` on the repo page |
+| **Review** | Saves to your own branch (`master` is protected); you open the pull request | ✅ Opens a pull request for you | ✅ Your own pull request |
+| **Open it** | [Edit the docs](https://app.pagescms.org/bforartists/manual/master/collection/docs) | ✏️ pencil on any file | Press `.` on the repo page |
 | **Verdict** | ⭐ **The advertised way** | Typos | Bulk and developer work |
 
-On the website, every page will have **Edit this page**, which opens that exact page in Pages CMS.
+On the website, every page has **Edit this page** at the bottom: it opens that exact file in GitHub's editor, and **Propose changes** makes the branch and pull request for you.
 
 ---
 
@@ -39,12 +37,14 @@ On the website, every page will have **Edit this page**, which opens that exact 
 ### ✍️ Writing a page
 
 1. Click **Edit the docs** above and sign in with your GitHub account.
-2. Open **📘 Documentation pages**. Pages are shown as a tree, like the sidebar.
-3. Change the form at the top (title, status, video, shared sections) and the text below.
-4. Press `/` on an empty line for the menu: headings, lists, **Image**, **Table**, **Quote**.
-5. Drag a screenshot into the page. It lands in the image library and the image bot files it.
-6. Click **Save** (top right). Pages CMS commits your change with your name.
-7. Check your change: on GitHub, the newest commit on the branch is *docs: update … (Pages CMS, your name)*. Only your lines should be green.
+2. In the branch menu at the top, **create a branch** for your change, for example `docs/fix-timeline`. `master` is protected, so saves go to your branch.
+3. Open **📘 Documentation pages**. Pages are shown as a tree, like the sidebar.
+4. Change the form at the top (title, status, video, shared sections) and the text below.
+5. Press `/` on an empty line for the menu: headings, lists, **Image**, **Table**, **Quote**.
+6. Drag a screenshot into the page. It lands in the image library and the image bot files it.
+7. Click **Save** (top right). Pages CMS commits your change with your name.
+8. Check your change: on GitHub, the newest commit on your branch is *docs: update … (Pages CMS, your name)*. Only your lines should be green.
+9. On GitHub, open a **pull request** from your branch into `master`. Checks and a 👀 preview link follow.
 
 ### 📁 New chapters and sub-chapters
 
@@ -68,6 +68,12 @@ You only type the title. The bot fills in the page ID, section and breadcrumb af
 | ♻️ A shared section | Pick it in **Shared sections on this page**; edit its text in **♻️ Shared snippets** |
 
 More: [Plain writing](Plain-writing).
+
+### 🤖 Your pull request opens by itself
+
+Save your edits to a branch named `docs2/edit/<your-topic>` (in Pages CMS, use the branch menu to create it). The first save opens the pull request into `master` automatically, and the preview and checks follow in a comment. Every further save on that branch updates the same pull request.
+
+One-time setting for the maintainer: **Settings → Actions → General → Workflow permissions → tick "Allow GitHub Actions to create and approve pull requests"**.
 
 ### ⚠️ Good to know
 

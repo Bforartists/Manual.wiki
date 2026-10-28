@@ -1,7 +1,5 @@
 # 🗺️ How Docs 2.0 works
 
-> 🧪 **Proposed workflow.** Docs 2.0 is being tested on the branch [`docs2/main`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2). The `.odt` manual on `master` is still the official one. GitHub wikis can't be branched, so this page shows the proposal live; it is written and reviewed in [`docs2/dev-docs/`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2/dev-docs).
-
 > **Less work for contributors, more for the reader. No server to run.**
 
 ---
@@ -9,7 +7,7 @@
 ## 🛣️ The road a page travels
 
 ```
-  📄 .odt chapters (master)                   ✍️ Writers
+  📄 .odt chapters (docs1/)                   ✍️ Writers
           │  converter (once per chapter)          │  Pages CMS · GitHub · own editor
           ▼                                        ▼
   ┌───────────────────────────────────────────────────────┐
@@ -54,5 +52,5 @@
 | 1 | 🧰 Writers install nothing |
 | 2 | ✍️ Pages contain no special codes ([Plain writing](Plain-writing)) |
 | 3 | 📝 Nothing is trimmed or reworded until the whole manual is migrated and live |
-| 4 | 🔒 `master` and the `.odt` manual stay untouched until Docs 2.0 is approved |
+| 4 | 📦 The `.odt` manual is archived in `docs1/`; Docs 2.0 on `master` is the official manual |
 | 5 | 🌐 Nothing reaches the live website without a maintainer's click |

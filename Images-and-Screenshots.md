@@ -1,7 +1,5 @@
 # 🖼️ Images and screenshots
 
-> 🧪 **Proposed workflow.** Docs 2.0 is being tested on the branch [`docs2/main`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2). The `.odt` manual on `master` is still the official one. GitHub wikis can't be branched, so this page shows the proposal live; it is written and reviewed in [`docs2/dev-docs/`](https://github.com/Bforartists/Manual/tree/docs2/main/docs2/dev-docs).
-
 > **Drop a screenshot into the page. The image bot names it, files it and removes copies.**
 
 ---
