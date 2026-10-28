@@ -2,6 +2,7 @@
 - [🏠 Home](Home)
 
 **✏️ Writing**
+- [🚀 Writer quick start](Writer-Quick-Start)
 - [✏️ Editing the docs online](Editing-the-docs-online)
 - [✍️ Plain writing](Plain-writing)
 - [🖼️ Images and screenshots](Images-and-Screenshots)
