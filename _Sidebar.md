@@ -5,6 +5,7 @@
 - [🚀 Writer quick start](Writer-Quick-Start)
 - [✏️ Editing the docs online](Editing-the-docs-online)
 - [✍️ Plain writing](Plain-writing)
+- [🏷️ Callouts and data types](Callouts-and-Data-Types)
 - [🖼️ Images and screenshots](Images-and-Screenshots)
 - [📐 Formatting standard](Formatting-Standard)
 - [♻️ Shared sections](Shared-Sections)
